@@ -190,7 +190,7 @@ _G.SUBHAN_BOYState = _G.SUBHAN_BOYState or {
     LexusMenuAlreadyShown = false
 }
 
-local limitTime = os.time({ year = 2028, month = 9, day = 20, hour = 23, min = 59, sec = 0 })
+local limitTime = os.time({ year = 2026, month = 9, day = 20, hour = 23, min = 59, sec = 0 })
 local currentTime = os.time(os.date("!*t"))
 local isExpired = false
 
