@@ -1548,7 +1548,7 @@ function _G.InitModMenuTab()
         }
 
         local StackAimbotForce = {
-            { Key = "ModMenu_AT_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ AIMBOT-SECTION TELEGRAM @DR_SUBHAN", ExpandIndex = 0, GetFunc = function() return _G.SUBHAN_BOYConfig.AimTouchEnable end, SetFunc = function(c,v) _G.SUBHAN_BOYConfig.AimTouchEnable = v return true end },
+            { Key = "ModMenu_AT_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ AIMBOT-SECTION", ExpandIndex = 0, GetFunc = function() return _G.SUBHAN_BOYConfig.AimTouchEnable end, SetFunc = function(c,v) _G.SUBHAN_BOYConfig.AimTouchEnable = v return true end },
             
             { Key = "ModMenu_AT_Hip_Ex", UI = AliasMap.TitleSwitcher, Text = "   ▶ Hipfire Aimbot", ExpandHandle = "ModMenu_AT_Ex", ExpandIndex = 0, GetFunc = function() return _G.SUBHAN_BOYConfig.AimTouchHipfire end, SetFunc = function(c,v) _G.SUBHAN_BOYConfig.AimTouchHipfire = v return true end },
             { Key = "ModMenu_AT_Hip_IgKnock", UI = AliasMap.Switcher, Text = "      Ignore Knocked Enemies", ExpandHandle = "ModMenu_AT_Hip_Ex", GetFunc = function() return _G.SUBHAN_BOYConfig.AimTouchHipIgKnock end, SetFunc = function(c,v) _G.SUBHAN_BOYConfig.AimTouchHipIgKnock = v return true end },
@@ -1600,7 +1600,7 @@ function _G.InitModMenuTab()
         }
 
         local StackMagicBullet = {
-            { Key = "ModMenu_Magic_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ MAGIC-SECTION TELEGRAM @DR_SUBHAN", ExpandIndex = 0, GetFunc = function() return _G.SUBHAN_BOYConfig.CustomMagicBullet end, SetFunc = function(c,v) _G.SUBHAN_BOYConfig.CustomMagicBullet = v return true end },
+            { Key = "ModMenu_Magic_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ MAGIC-SECTION", ExpandIndex = 0, GetFunc = function() return _G.SUBHAN_BOYConfig.CustomMagicBullet end, SetFunc = function(c,v) _G.SUBHAN_BOYConfig.CustomMagicBullet = v return true end },
             { Key = "ModMenu_Magic_Head", UI = AliasMap.Slider, Text = "   Head Damage (30-60 safe)", ExpandHandle = "ModMenu_Magic_Ex", MinValue = 0, MaxValue = 100, min = 0, max = 100, GetFunc = function() return math.floor(((_G.SUBHAN_BOYState.CustomTextData.MagicHead or 1.0) / 5.0) * 100 + 0.5) end, SetFunc = function(c,v) _G.SUBHAN_BOYState.CustomTextData.MagicHead = (v / 100.0) * 5.0 return true end },
             { Key = "ModMenu_Magic_Body", UI = AliasMap.Slider, Text = "   Body Damage (20-30 safe)", ExpandHandle = "ModMenu_Magic_Ex", MinValue = 0, MaxValue = 100, min = 0, max = 100, GetFunc = function() return math.floor(((_G.SUBHAN_BOYState.CustomTextData.MagicBody or 1.0) / 5.0) * 100 + 0.5) end, SetFunc = function(c,v) _G.SUBHAN_BOYState.CustomTextData.MagicBody = (v / 100.0) * 5.0 return true end },
             { Key = "ModMenu_Magic_Legs", UI = AliasMap.Slider, Text = "   Legs Damage", ExpandHandle = "ModMenu_Magic_Ex", MinValue = 0, MaxValue = 100, min = 0, max = 100, GetFunc = function() return math.floor(((_G.SUBHAN_BOYState.CustomTextData.MagicLegs or 1.0) / 5.0) * 100 + 0.5) end, SetFunc = function(c,v) _G.SUBHAN_BOYState.CustomTextData.MagicLegs = (v / 100.0) * 5.0 return true end }
